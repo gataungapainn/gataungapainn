@@ -50,8 +50,8 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gataungapainn&show_icons=true&theme=nord&hide_border=true&count_private=true" alt="GitHub Stats" height="170" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gataungapainn&theme=nord&hide_border=true" alt="GitHub Streak" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api?username=gataungapainn&show_icons=true&theme=nord&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" height="170" />
+  <img src="https://streak-stats.demolab.com?user=gataungapainn&theme=nord&hide_border=true" alt="GitHub Streak" height="170" />
 </div>
 
 <div align="center">
